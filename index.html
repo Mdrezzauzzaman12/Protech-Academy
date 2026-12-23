@@ -5,7 +5,7 @@
 <header><nav class="nav">
 <a class="logo" href="index.html">ProTech<span>Academy</span><small>LEARN • GROW • EARN</small></a>
 <form class="search" action="courses.html"><input name="q" placeholder="Search courses..."><button>🔍</button></form>
-<div class="menu"><a href="about.html#featured">Featured in</a><a href="courses.html">All Courses</a><a href="blog.html">eBook</a><a href="about.html">About Us</a></div>
+<button class="burger" aria-label="Menu" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button><div class="menu"><a href="about.html#featured">Featured in</a><a href="courses.html">All Courses</a><a href="blog.html">eBook</a><a href="about.html">About Us</a></div>
 <div class="cart" onclick="toast('Cart-e '+cart.length+' course ache')">🛒<b>0</b></div>
 <a class="btn ghost" href="contact.html">Login</a><a class="btn orange" href="contact.html">Register</a>
 </nav></header><section class="hero"><div class="container hero-grid"><div>
@@ -58,4 +58,5 @@
 </div><div class="copy">© 2026 ProTech Academy • Md Reza Uzzaman • All rights reserved • <a href="#">Privacy Policy</a> • <a href="#">Terms</a> • <a href="#">Refund Policy</a></div></div></footer>
 <a class="wa" href="https://wa.me/8801764896013" target="_blank" title="WhatsApp-e message korun">💬</a>
 <div class="toast" id="toast"></div>
-<script src="js/data.js"></script><script src="js/main.js"></script></body></html>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script></body></html>
